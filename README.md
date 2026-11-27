@@ -2,8 +2,7 @@
 
 The installer that connects an AI agent on your computer to
 [Dayan](https://dayan.equesai.tech), so Dayan can study and build with you
-right on your own machine. Dayan Agent works in **Claude Code** (recommended)
-or **Codex**.
+right on your own machine. Dayan Agent works in **Dayan IDE**.
 
 ## Download
 
